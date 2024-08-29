@@ -23,7 +23,7 @@ Let's say we've gone through imaging processing on FreeSurfer for a subject name
 When using the Load>Patient(s) option, you'll want to select the 'ABCDatafile' folder. The application will then read through the tree structure and offer the user a set of defined options that can be loaded into the viewing pane.
 
 ## Multiple Subjects
-When using Load>Patient(s), selecting multiple 'ABCDatafiles' is permitted (granted they are within the same folder). When multiple subjects are selected, the application will attempt to find a folder labeled 'fsaverage' that could be located within the IMG folder of one of the selected subjects. If no 'fsaverage' folder is detected, you will be prompted to select the 'fsaverage' folder manually. The 'fsaverage' folder is an optional processing step when using Freesurfer for brain surface reconstructions. See the [Freesurfer Wiki][freesurferWiki] for more details.
+When using Load>Patient(s), selecting multiple 'ABCDatafiles' is permitted (granted they are within the same folder). When multiple subjects are selected, the application will attempt to find a folder labeled 'fsaverage' that could be located within the IMG folder of one of the selected subjects. If no 'fsaverage' folder is detected, you will be prompted to select the 'fsaverage' folder manually. The creation of the 'fsaverage' folder is an optional processing step when using Freesurfer for brain surface reconstructions. See the [Freesurfer Wiki][freesurferWiki] for more details.
 
 ## Next: [Using BrainViewer][useGUILink]
 
