@@ -20,3 +20,5 @@ The following MATLAB products/toolboxes are need to utilize all BrainViewer func
 * Image Processing Toolbox
 * Statistics and Machine Learning Toolbox
 * Curve Fitting Toolbox
+
+### Next: [Recognized Folders and Data Structures]()
