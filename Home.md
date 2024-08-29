@@ -7,6 +7,6 @@ The purpose of this wiki is to familiarize the user with features of the applica
 
 [initialSetupLink]: https://github.com/adkinson/BrainViewer/wiki/Initial-Setup
 
-[useGUILink]: 
+[useGUILink]: https://github.com/adkinson/BrainViewer/wiki/Using-BrainViewer
 
 [dataStructureLink]: https://github.com/adkinson/BrainViewer/wiki/Data-and-Folder-Structures
