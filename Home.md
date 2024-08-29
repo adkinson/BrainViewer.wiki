@@ -3,15 +3,10 @@ The purpose of this wiki is to familiarize the user with features of the applica
 
 1. [Initial Setup][initialSetupLink]
 2. [Recognized Folder and Data Structures][dataStructureLink]
-3. [Getting familiar with the GUI][familiarGUILink]
-4. [Loading Data][loadDataLink]
-
-
+3. [Using the GUI][useGUILink]
 
 [initialSetupLink]: https://github.com/adkinson/BrainViewer/wiki/Initial-Setup
 
-[familiarGUILink]: 
+[useGUILink]: 
 
 [dataStructureLink]: https://github.com/adkinson/BrainViewer/wiki/Data-and-Folder-Structures
-
-[loadDataLink]: 
