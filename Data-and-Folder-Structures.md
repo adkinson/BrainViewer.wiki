@@ -25,4 +25,8 @@ When using the Load>Patient(s) option, you'll want to select the 'ABCDatafile' f
 ## Multiple Subjects
 When using Load>Patient(s), selecting multiple 'ABCDatafiles' is permitted (granted they are within the same folder). When multiple subjects are selected, the application will attempt to find a folder labeled 'fsaverage' that could be located within the IMG folder of one of the selected subjects. If no 'fsaverage' folder is detected, you will be prompted to select the 'fsaverage' folder manually. The 'fsaverage' folder is an optional processing step when using Freesurfer for brain surface reconstructions. See the [Freesurfer Wiki][freesurferWiki] for more details.
 
+## Next: [Using BrainViewer][useGUILink]
+
 [freesurferWiki]: https://surfer.nmr.mgh.harvard.edu/fswiki
+
+[useGUILink]: https://github.com/adkinson/BrainViewer/wiki/Using-BrainViewer
