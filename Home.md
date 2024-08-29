@@ -6,7 +6,7 @@ The purpose of this wiki is to familiarize the user with features of the applica
 3. [Accepted Data Types and Folder Structures][dataStructureLink]
 4. [Loading Data][loadDataLink]
 
-[initialSetupLink]: 
+[initialSetupLink]: https://github.com/adkinson/BrainViewer/wiki/Initial-Setup
 [familarGUILink]:
 [dataStructureLink]:
 [loadDataLink]:
